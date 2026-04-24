@@ -1,4 +1,3 @@
-clear; clc; close all;
 
 %% =========================================================
 % CASE A: SMART HOME ENERGY MANAGEMENT
